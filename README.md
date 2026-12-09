@@ -72,6 +72,8 @@ See and edit your Dreams profile the way it looks in the game.
 - Double-click an imp to equip it.
 - Imps without a picture get one drawn automatically from the imp's data.
 
+![Screenshot](My-Imps.png)
+
 ---
 
 ## My Creations
@@ -109,6 +111,8 @@ Select a creation and click the **edit (pencil)** button to open its page:
 - **Set Background Photo** for your profile.
 - **Save Image:** export a photo as a JPEG wherever you like (this never changes your save).
 - **Delete** photos and check your **Limits Info**.
+
+![Screenshot](My-Photos.png)
 
 ---
 
@@ -236,3 +240,8 @@ Turn sound files into Dreams sound gadgets.
 - Please **credit the original creators** of any models, images or sounds you import. Name them, and where you found their work, in the imported creation's description.
 - Paint-method image importing was inspired by **coynem's importer**.
 - *Dreams* is a trademark of Sony Interactive Entertainment. This is an unofficial fan-made tool and isn't affiliated with or endorsed by Sony or Media Molecule.
+
+That's pretty much it! Enjoy using this tool!
+**Youtube Channel** - https://www.youtube.com/@CallOfXGamer
+
+![Screenshot](logo.png)
