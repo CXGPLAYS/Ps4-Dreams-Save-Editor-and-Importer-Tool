@@ -240,8 +240,3 @@ Turn sound files into Dreams sound gadgets.
 - Please **credit the original creators** of any models, images or sounds you import. Name them, and where you found their work, in the imported creation's description.
 - Paint-method image importing was inspired by **coynem's importer**.
 - *Dreams* is a trademark of Sony Interactive Entertainment. This is an unofficial fan-made tool and isn't affiliated with or endorsed by Sony or Media Molecule.
-
-That's pretty much it! Enjoy using this tool!
-**Youtube Channel** - https://www.youtube.com/@CallOfXGamer
-
-![Screenshot](logo.png)
