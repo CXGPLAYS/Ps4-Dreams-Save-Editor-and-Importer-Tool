@@ -4,6 +4,9 @@ A Windows desktop tool for editing a **decrypted Dreams (PS4) save** and importi
 
 Edit your profile, imps, creations and photos, and bring outside content into Dreams.
 
+![Screenshot](Profile-Preview.png)
+![Screenshot](3d-Model-Viewer-Preview.png)
+
 > [!NOTE]
 > **This tool was developed with the assistance of Artificial Intelligence (AI).** AI was used to help with parts of the development process, including programming assistance, troubleshooting, suggestions, and/or improvements. The final tool, its implementation, and any modifications were reviewed and put together by me.
 
@@ -80,6 +83,8 @@ Browse and manage every creation in your save.
 - **Refresh** reloads the list when your save has changed (and tells you when nothing has changed).
 - **Add Blank Creation:** make a new empty **Element, Scene, Dream or Collection**.
 
+![Screenshot](My-Creations-Preview.png)
+
 ### Editing a creation
 
 Select a creation and click the **edit (pencil)** button to open its page:
@@ -92,6 +97,8 @@ Select a creation and click the **edit (pencil)** button to open its page:
 - **Set As Homespace / Remove As Homespace** for scenes. If you're replacing a homespace that's already set, the tool asks first and offers to back up your save.
 
 > **Homespace note:** your save needs a homespace slot. If it doesn't have one, place something in your homespace in Dreams and save, then decrypt your save again and open the new copy in this tool.
+
+![Screenshot](Edit-Creation-Preview.png)
 
 ---
 
@@ -152,6 +159,8 @@ Identical parts (even moved, rotated or mirrored copies) are saved as **live clo
 
 > Imported models can use a fair amount of thermo. Importing one asset at a time is recommended over whole maps or buildings with interiors.
 
+![Screenshot](Pc-Model-Importer-Preview.png)
+
 ---
 
 ## Image Importer
@@ -167,6 +176,8 @@ Turn pictures into Dreams elements.
   - **Texture Quality:** 25%, 50%, 75%, 100%, or Max.
 - **Paint:** builds the picture from square Dreams **paint flecks**. Transparency is kept, including see-through pixels. *(Inspired by coynem's importer.)*
   - **Resolution** (pixels on the longest side): 50, 150, 300, 450 or 900, or **Custom** to type any size from 8 to 900.
+
+![Screenshot](Image-Importer-Preview.png)
 
 ### Extras
 
@@ -186,6 +197,8 @@ Turn sound files into Dreams sound gadgets.
 - Pick a category: **Sound Effect, Instrument or Music**.
 - You can keep listening while the import runs.
 - It saves an **Element** with a single **sound gadget**, ready to use in Dreams.
+
+![Screenshot](Audio-Importer-Preview.png)
 
 ---
 
